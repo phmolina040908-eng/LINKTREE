@@ -1,0 +1,28 @@
+body {
+    background-color: rgb(149, 238, 238);
+    font-family: 'Trebuchet MS';
+    color: burlywood;
+    text-align: center;
+
+}
+a {
+background-color: oldlace;
+font-size: 20px;
+border-radius: 10px;
+padding: 10px;
+text-align: center;
+margin: 10px;
+color: slateblue;
+}
+
+img{
+    width: 300px;
+    height: 300px;
+border-radius: 75px;
+}
+
+h2{
+    font-size: 18px;
+}
+p {font-size: 20px;
+}
